@@ -1,0 +1,30 @@
+<h2 *ngIf="!id">Thêm sản phẩm</h2>
+<h2 *ngIf="id">Sửa sản phẩm</h2>
+
+
+<form [formGroup]="form" (ngSubmit)="save()" class="form">
+<div class="form-row">
+<label>Tên</label>
+<input formControlName="name" />
+<div class="error" *ngIf="form.get('name')?.touched && form.get('name')?.invalid">
+Tên là bắt buộc (ít nhất 2 ký tự)
+</div>
+</div>
+
+
+<div class="form-row">
+<label>Giá</label>
+<input type="number" formControlName="price" />
+<div class="error" *ngIf="form.get('price')?.touched && form.get('price')?.invalid">
+Giá phải lớn hơn 0
+</div>
+</div>
+
+
+<div class="form-row">
+<label>Mô tả</label>
+<textarea formControlName="description"></textarea>
+</div>
+
+
+<div class="actions">

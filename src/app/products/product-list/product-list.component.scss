@@ -1,0 +1,6 @@
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.btn { background:#2b6cb0; color:white; padding:8px 12px; text-decoration:none; border-radius:6px; }
+.table { width:100%; border-collapse:collapse; }
+.table th, .table td { border:1px solid #e2e8f0; padding:8px; }
+.actions { display:flex; gap:8px; }
+button { background:#e53e3e; color:white; border:none; padding:6px 10px; border-radius:6px; cursor:pointer; }

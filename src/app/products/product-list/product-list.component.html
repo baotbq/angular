@@ -1,0 +1,33 @@
+<div class="header">
+  <h2>Danh sách sản phẩm</h2>
+  <a routerLink="/products/add" class="btn">+ Thêm sản phẩm</a>
+</div>
+
+<div *ngIf="loading">Đang tải...</div>
+<div *ngIf="error">{{ error }}</div>
+
+<table class="table" *ngIf="!loading && products.length">
+  <thead>
+    <tr>
+      <th>Tên</th>
+      <th>Giá</th>
+      <th>Mô tả</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of products">
+      <td>{{ p.name }}</td>
+      <td>{{ p.price | number }}</td>
+      <td>{{ p.description || '-' }}</td>
+      <td class="actions">
+        <a [routerLink]="['/products/edit', p.id]">Sửa</a>
+        <button (click)="deleteProduct(p.id)">Xoá</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<div *ngIf="!loading && !products.length">
+  Không có sản phẩm.
+</div>

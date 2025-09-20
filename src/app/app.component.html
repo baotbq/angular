@@ -1,0 +1,10 @@
+<nav class="nav">
+  <div class="container">
+    <a routerLink="/products" class="brand">Product App</a>
+  </div>
+</nav>
+<main class="container">
+  <h1>Welcome to Product App</h1>
+  <a routerLink="/products" class="btn" (click)="onGoToProducts()">Xem danh sách sản phẩm</a>
+  <router-outlet></router-outlet>
+</main>

@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro Max",
+      "price": 2999,
+      "description": "Flagship của Apple, màn hình 6.7 inch, chip A17 Pro"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S24 Ultra",
+      "price": 2499,
+      "description": "Điện thoại cao cấp Samsung, camera 200MP, hỗ trợ S-Pen"
+    },
+    {
+      "id": 3,
+      "name": "MacBook Pro 16 M3 Max",
+      "price": 5999,
+      "description": "Laptop cao cấp của Apple, chip M3 Max, RAM 32GB"
+    },
+    {
+      "id": 4,
+      "name": "Asus ROG Strix",
+      "price": 1999,
+      "description": "Laptop gaming mạnh mẽ, RTX 4070, màn hình 240Hz"
+    },
+    {
+      "id": 5,
+      "name": "Sony WH-1000XM5",
+      "price": 499,
+      "description": "Tai nghe chống ồn tốt nhất, pin 30h, hỗ trợ LDAC"
+    }
+  ]
+}
